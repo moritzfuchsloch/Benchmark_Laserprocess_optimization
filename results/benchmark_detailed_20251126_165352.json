@@ -1,0 +1,10 @@
+{
+  "Differential Evolution": {
+    "optimizer": "Differential Evolution",
+    "cost_mode": "weighted_sum",
+    "n_runs": 3,
+    "max_iterations": 150,
+    "iterations_mean": 19.333333333333332,
+    "iterations_std": 8.806563209081938,
+    "iterations_median": 24.0,
+    "iterations_min": 

@@ -1,0 +1,4 @@
+optimizer,iterations_mean,iterations_std,iterations_median,success_rate,best_cost_mean,all_iterations
+Random Search,200.0,0.0,200.0,0.0,1.0034562945365906,"[200, 200, 200, 200, 200, 200, 200, 200, 200, 200]"
+Genetic Algorithm,200.0,0.0,200.0,0.0,1.6109505784511566,"[200, 200, 200, 200, 200, 200, 200, 200, 200, 200]"
+Bayesian Optimization,200.0,0.0,200.0,0.0,0.9004411709308625,"[200, 200, 200, 200, 200, 200, 200, 200, 200, 200]"

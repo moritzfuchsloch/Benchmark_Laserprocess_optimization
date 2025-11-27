@@ -1,0 +1,10 @@
+{
+  "Random Search": {
+    "optimizer": "Random Search",
+    "cost_mode": "weighted_sum",
+    "n_runs": 3,
+    "max_iterations": 100,
+    "iterations_mean": 100.0,
+    "iterations_std": 0.0,
+    "iterations_median": 100.0,
+    "iterations_min": 

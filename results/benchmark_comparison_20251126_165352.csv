@@ -1,0 +1,4 @@
+optimizer,iterations_mean,iterations_std,iterations_median,success_rate,best_cost_mean,best_cost_std,time_per_run
+Particle Swarm,17.0,16.97056274847714,5.0,1.0,0.0,0.0,0.9755290349324545
+Differential Evolution,19.333333333333332,8.806563209081938,24.0,1.0,0.0,0.0,1.0904096762339275
+Bayesian Optimization,26.0,10.708252269472673,24.0,1.0,0.0,0.0,6.244002342224121
